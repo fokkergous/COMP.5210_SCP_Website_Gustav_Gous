@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="css\index.css" rel="stylesheet">
+    <title>Home</title>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+    </style>
+
+</head>
+
+<body class="container">
+
+ <!-- Nav Bar -->
+
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu">
+    <span class="menu-toggle__icon" aria-hidden="true">
+      <span></span>
+      <span></span>
+      <span></span>
+    </span>
+    <span class="menu-toggle__label">Menu</span>
+  </button>
+  <div class="nav-overlay"></div>
+
+  <div class="navbar" id="primary-nav">
+    <img src="images\Pi7_SCP-Logo.png" alt="SCP Foundation logo" class="logo">
+    <nav>
+      <ul class="topnav">
+        <li><a class="active" href="index.html">HOME</a></li>
+        <li><a href="scp-002.html">SCP-002</a></li>
+        <li><a href="scp-003.html">SCP-003</a></li>
+        <li><a href="scp-004.html">SCP-004</a></li>
+        <li><a href="scp-005.html">SCP-005</a></li>
+        <li><a href="scp-006.html">SCP-006</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- Return To Top -->
+
+  <button onclick="topFunction()" id="ReturnToTop" title="ReturnToTop">↑</button>
+  
+  <script src="Javascript\CTA_RTT.js"></script>  
+
+
+
+  <!-- Scroll For More -->
+
+  <button onclick="scrollDown()" id="ScrollDownBtn" title="ScrollDown" style="font-family: Tahoma, sans-serif;">SCROLL FOR MORE<br>↓</button>
+
+  <script src="Javascript\CTA_SFM.js"></script> 
+
+
+
+ <!-- Content Section -->
+
+  <section class="video-section">
+    <div id="video-background">
+      <div id="player"></div>
+    </div>
+
+    <div class="centered">
+      <h2 class="hero-title">SCP Foundation</h2>
+      <div class="hero-divider" aria-hidden="true"></div>
+      <p class="hero-motto">Secure, Contain, Protect</p>
+    </div>
+  </section>
+
+    <main class="content-container">
+  
+    <div class="flex-row">
+        <img src="images\800px-SCP002.jpg" alt="SCP-002" class="index-img">
+        <p>SCP-002 is a living, room like organism of unknown origin that mimics the interior of a furnished apartment. It appears to sustain itself by converting organic matter, particularly human victims, into new structural components. Due to its parasitic nature and cognitive hazard potential, SCP-002 is kept under strict containment by the SCP Foundation.
+            <a href="scp-002.html" class="btn">Learn More</a>
+        </p>
+    </div>
+
+    <hr>
+
+        <div class="flex-row">
+        <img src="images\SCP-003.jpg" alt="SCP-003" class="index-img">
+        <p>SCP-003 is a partially living mechanical entity of extreme age, composed of a biological core integrated with complex artificial components. It exhibits rapid self repair and intelligence when exposed to heat, posing a serious global threat if fully activated. To prevent escalation, SCP-003 is kept in a permanently cooled state under constant monitoring by the SCP Foundation.
+           <a href="scp-003.html" class="btn">Learn More</a>
+        </p>
+    </div>
+    
+    <hr>
+    
+        <div class="flex-row">
+        <img src="images\SCP004_door.jpg" alt="SCP-004" class="index-img">
+        <p>SCP-004 is a set of ancient keys linked to a sealed door of unknown origin. Each key produces a different and often lethal effect when used without the correct sequence. Improper interaction has resulted in severe spatial and biological anomalies. Because of its unpredictable behavior, SCP-004 is handled only under strict procedural controls by the SCP Foundation.
+            <a href="scp-004.html" class="btn">Learn More</a>
+        </p>
+    </div>
+    
+    <hr>
+
+        <div class="flex-row">
+        <img src="images\SCP-005.png" alt="SCP-005" class="index-img">
+        <p>SCP-005 is a small metallic key capable of opening nearly any mechanical or electronic lock. Despite this ability, its method of operation does not rely on conventional engineering principles. Use of SCP-005 has produced unpredictable and sometimes dangerous outcomes, leading the SCP Foundation to restrict its access to authorized personnel only.
+            <a href="scp-005.html" class="btn">Learn More</a>
+        </p>
+    </div>
+    
+    <hr>
+
+        <div class="flex-row">
+        <img src="images\SCP-006.jpg" alt="SCP-006" class="index-img">
+        <p>SCP-006 is a highly preserved liquid of unknown origin that produces powerful regenerative and life extending effects in humans. Exposure results in rapid healing, disease resistance, and significantly prolonged lifespan. Due to its profound impact on human biology and potential for misuse, access to SCP-006 is tightly controlled and granted only under the highest authorization by the SCP Foundation.
+            <a href="scp-006.html" class="btn">Learn More</a>
+        </p>
+    </div>
+
+      </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <a href="Index.html" class="site-footer__brand" aria-label="SCP Foundation home">
+          <img src="images\Pi7_SCP-Logo.png" alt="SCP Foundation logo" class="site-footer__logo">
+        </a>
+        <div class="site-footer__links" aria-label="SCP Foundation office links">
+          <span>Other Offices:</span> <!-- These links are placeholders and do not lead to actual pages, for assignment purposes only -->
+          <a href="#" onclick="return false;">Site-42</a> <!-- The answer to the Ultimate Question of Life, The Universe, and Everything -->
+          <a href="#" onclick="return false;">Area-12</a> 
+          <a href="#" onclick="return false;">Site-64</a>
+        </div>
+        <p class="site-footer__copyright">Copyright SCP Foundation 2026</p>
+      </div>
+    </footer>
+
+
+<script src="https://www.youtube.com/iframe_api"></script>
+<script src="javascript/CTA_RTT.js"></script>
+<script src="Javascript\Index.js"></script>
+<script src="Javascript\nav-drawer.js"></script>
+
+</body>
+</html>
